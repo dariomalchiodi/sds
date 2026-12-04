@@ -1282,7 +1282,7 @@ variabile aleatoria che indica il numero di grida lanciate, e assumiamo
 \mathbb P(X = 3) = \tfrac{1}{8} \enspace.
 ```
 
-Scrivete la funzione di ripartizione $F_X$, visualizzatene il graifco e poi
+Scrivete la funzione di ripartizione $F_X$, visualizzatene il grafico e poi
 utilizzate il {prf:ref}`lemma-ripartizione-intervallo` per calcolare le
 seguenti probabilità:
 
